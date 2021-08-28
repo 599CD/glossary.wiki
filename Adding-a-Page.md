@@ -8,11 +8,11 @@ Under the [Articles](https://github.com/599CD/glossary/tree/main/articles) folde
 
 Create a new markdown (`.md`) file and add your content, if you have an images add them to the subfolder.
 
-When complete run the site:
+Add your page to the Table of Contents [toc.yml](https://github.com/599CD/glossary/blob/main/articles/access/toc.yml)
+
+When complete run the site to check everything is working correct, check you can navigate to your new page:
 
 `docfx serve _site`
-
-Check your page works as expected.
 
 When committing add the Issue # to your commit so it get's assigned, otherwise manually add it later.
 
