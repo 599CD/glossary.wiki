@@ -4,6 +4,18 @@ Add or assign an [Issue](https://github.com/599CD/glossary/issues) so others kno
 
 Add your content.
 
+Add the [metadata](https://docs.microsoft.com/en-us/contribute/metadata) at the top of the page, although this isn't used currently used, it's good for reference and a great habit if you are contributing to [MS Docs](https://docs.microsoft.com/).
+
+```markdown
+---
+title: What is a Microsoft Access Database?
+description: In this tutorial, you will learn what databases are, in general, and what Microsoft Access is, specifically.
+author: alexhedley
+---
+```
+
+`author` being your GitHub username.
+
 Under the [Articles](https://github.com/599CD/glossary/tree/main/articles) folder locate the section you wish to add to, i.e. [Access](https://github.com/599CD/glossary/tree/main/articles/access).
 
 Create a new markdown (`.md`) file and add your content, if you have an images add them to the subfolder.
