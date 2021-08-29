@@ -20,6 +20,8 @@ Under the [Articles](https://github.com/599CD/glossary/tree/main/articles) folde
 
 Create a new markdown (`.md`) file and add your content, if you have an images add them to the subfolder.
 
+Use the [Template](https://github.com/599CD/glossary/blob/main/articles/access/TEMPLATE.md) as a guide.
+
 Add your page to the Table of Contents [toc.yml](https://github.com/599CD/glossary/blob/main/articles/access/toc.yml)
 
 When complete run the site to check everything is working correct, check you can navigate to your new page:
